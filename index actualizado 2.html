@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Doctorado en Ciencias Administrativas | UABC</title>
+    <meta name="description" content="Doctorado en Ciencias Administrativas de la Universidad Autónoma de Baja California.">
+    <meta name="keywords" content="Doctorado en Ciencias Administrativas, UABC, Posgrado, Investigación">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnHxyll0P4LT6VtY39v4pYmA9nUsyX2VYwiVdc+GqORdzdrIW3DCr4k74mV0R1RvNcrediOYM/qfNwCuWHa3xg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        :root {
+            --brand-primary: #006341;
+            --brand-primary-dark: #004225;
+            --brand-secondary: #c1960b;
+            --brand-accent: #f2d16d;
+            --brand-dark: #0f281a;
+            --brand-light: #f7f3e6;
+            --gradient: linear-gradient(135deg, var(--brand-primary), var(--brand-primary-dark));
+            --font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-family);
+            color: #1f2a37;
+            background-color: #ffffff;
+            padding-top: 88px;
+        }
+
+        .bg-gradient {
+            background: var(--gradient);
+        }
+
+        .navbar-brand .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: rgba(242, 209, 109, 0.18);
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            color: black !important;
+        }
+
+        .nav-link:hover,
+        .nav-link:focus,
+        .nav-link.active {
+            color: black !important;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, rgba(0, 99, 65, 0.92), rgba(0, 66, 37, 0.95));
+            padding: 8rem 0 6rem;
+            position: relative;
+        }
+
+        .background-shape {
+            position: absolute;
+            inset: -20% 40% -20% -10%;
+            background: radial-gradient(circle at top right, rgba(242, 209, 109, 0.5), transparent 55%),
+                radial-gradient(circle at bottom left, rgba(0, 66, 37, 0.7), transparent 60%);
+            transform: rotate(-8deg);
+            filter: blur(4px);
+        }
+
+        .hero .glass-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(18px);
+            border-radius: 24px;
+            border: 1px solid rgba(242, 209, 109, 0.28);
+            color: #fefcf7;
+        }
+
+        .hero .glass-card h2 {
+            color: var(--brand-accent);
+        }
+
+        .hero .meta-item span {
+            display: block;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight-grid {
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+
+        .highlight-card {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 1.75rem;
+            box-shadow: 0 18px 30px -18px rgba(15, 23, 42, 0.28);
+            border: 1px solid rgba(193, 150, 11, 0.25);
+        }
+
+        .feature-tile {
+            background: var(--brand-light);
+            border-radius: 20px;
+            padding: 1.75rem;
+            border: 1px solid rgba(0, 99, 65, 0.15);
+        }
+
+        .two-column-list {
+            columns: 2;
+            gap: 1.25rem;
+            padding-left: 1rem;
+        }
+
+        .two-column-list li {
+            margin-bottom: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .two-column-list {
+                columns: 1;
+            }
+
+            body {
+                padding-top: 72px;
+            }
+        }
+
+        .stage-card {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 2rem;
+            box-shadow: 0 16px 30px -24px rgba(15, 23, 42, 0.45);
+            border: 1px solid rgba(0, 99, 65, 0.12);
+        }
+
+        .curriculum-table th,
+        .curriculum-table td {
+            text-align: center;
+            vertical-align: middle;
+            padding: 1.15rem;
+        }
+
+        .curriculum-table tbody tr:nth-child(odd) {
+            background: rgba(193, 150, 11, 0.08);
+        }
+
+        .counter-card {
+            background: var(--brand-dark);
+            color: #fff;
+            border-radius: 18px;
+            padding: 2rem 1.5rem;
+            box-shadow: inset 0 0 0 1px rgba(242, 209, 109, 0.25);
+        }
+
+        .counter-card strong {
+            color: var(--brand-accent);
+        }
+
+        .accordion-button:not(.collapsed) {
+            color: var(--brand-primary);
+            background-color: rgba(193, 150, 11, 0.16);
+        }
+
+        .accordion-button:focus {
+            border-color: rgba(0, 99, 65, 0.35);
+            box-shadow: none;
+        }
+
+        .timeline {
+            list-style: none;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.5rem;
+            top: 0.5rem;
+            bottom: 0.5rem;
+            width: 2px;
+            background: var(--brand-secondary);
+        }
+
+        .timeline li {
+            margin-bottom: 2rem;
+            padding-left: 1.75rem;
+            position: relative;
+        }
+
+        .timeline li::before {
+            content: '';
+            position: absolute;
+            left: -0.2rem;
+            top: 0.3rem;
+            width: 12px;
+            height: 12px;
+            background: var(--brand-primary);
+            border-radius: 50%;
+            box-shadow: 0 0 0 6px rgba(0, 99, 65, 0.15);
+        }
+
+        .faculty-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 1.75rem;
+            box-shadow: 0 18px 34px -24px rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(0, 99, 65, 0.12);
+            height: 100%;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, rgba(193, 150, 11, 0.15), rgba(0, 99, 65, 0.12));
+            border-radius: 24px;
+            border: 1px solid rgba(0, 99, 65, 0.18);
+            padding: 2.5rem;
+        }
+
+        .footer {
+            background: #08170f;
+            color: rgba(255, 255, 255, 0.78);
+        }
+
+        .footer a {
+            color: rgba(242, 209, 109, 0.85);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer .footer-ribbon {
+            display: inline-block;
+            padding: 0.35rem 1rem;
+            background: var(--brand-primary);
+            color: #fff;
+            border-radius: 999px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+        }
+
+        .footer .contact-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 18px;
+            padding: 1.75rem;
+            border: 1px solid rgba(193, 150, 11, 0.15);
+            height: 100%;
+        }
+
+        table thead th {
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-size: 0.85rem;
+        }
+
+        .curriculum-table tbody td:first-child {
+            font-weight: 600;
+            color: var(--brand-primary);
+        }
+
+        .feature-tile h3,
+        .highlight-card h3,
+        .stage-card h3 {
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .faculty-card h4 {
+            font-weight: 700;
+            font-size: 1.15rem;
+        }
+
+        .faculty-card p {
+            margin-bottom: 0.35rem;
+        }
+
+        .table caption {
+            caption-side: top;
+            font-weight: 600;
+            color: var(--brand-primary);
+        }
+
+        .cta-card {
+            background: var(--gradient);
+            color: #fff;
+            border-radius: 24px;
+            padding: 2.25rem;
+            box-shadow: 0 20px 40px -24px rgba(0, 66, 37, 0.5);
+        }
+
+        .person-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 1.75rem;
+            height: 100%;
+            border: 1px solid rgba(0, 99, 65, 0.12);
+            box-shadow: 0 12px 24px -20px rgba(15, 23, 42, 0.6);
+        }
+
+        .person-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 24px;
+            padding: 2rem;
+            border: 1px solid rgba(193, 150, 11, 0.2);
+            box-shadow: 0 24px 46px -28px rgba(15, 23, 42, 0.35);
+        }
+
+        .mission-vision-card {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 2rem;
+            border: 1px solid rgba(0, 99, 65, 0.12);
+            box-shadow: 0 18px 30px -22px rgba(15, 23, 42, 0.3);
+            height: 100%;
+        }
+
+        .mission-vision-card h3 {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .placeholder-copy {
+            border-radius: 16px;
+            background: rgba(0, 99, 65, 0.08);
+            min-height: 140px;
+        }
+
+        footer {
+            background: linear-gradient(180deg, #021509 0%, #041d0e 100%);
+        }
+
+        footer a:hover {
+            color: var(--brand-accent) !important;
+        }
+
+        .table thead th {
+            border-bottom: none;
+        }
+
+        .table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(193, 150, 11, 0.08);
+        }
+
+        .table-hover tbody tr:hover {
+            background-color: rgba(193, 150, 11, 0.16);
+        }
+
+        .alert-info {
+            background-color: rgba(242, 209, 109, 0.22);
+            border: 1px solid rgba(193, 150, 11, 0.25);
+            color: #4f3b09;
+            border-radius: 18px;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-primary);
+            border-color: var(--brand-primary);
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: var(--brand-primary-dark);
+            border-color: var(--brand-primary-dark);
+        }
+
+        .btn-outline-primary {
+            color: var(--brand-secondary);
+            border-color: var(--brand-secondary);
+        }
+
+        .btn-outline-primary:hover,
+        .btn-outline-primary:focus {
+            background-color: var(--brand-secondary);
+            color: #fff;
+        }
+
+        .badge.bg-light {
+            color: var(--brand-primary) !important;
+        }
+
+        .text-primary {
+            color: var(--brand-primary) !important;
+        }
+
+        .bg-primary {
+            background-color: var(--brand-primary) !important;
+        }
+
+        .border-primary {
+            border-color: var(--brand-primary) !important;
+        }
+
+        a {
+            color: var(--brand-primary);
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--brand-secondary);
+        }
+
+        @media (max-width: 992px) {
+            .navbar-brand span.fw-semibold {
+                font-size: 0.95rem;
+            }
+
+            .hero {
+                padding: 6rem 0 4rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero .hero-meta {
+                gap: 1.5rem;
+            }
+
+            .highlight-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark bg-gradient shadow-sm fixed-top py-3">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+            <img src="../img/logo-fca.png" alt="Logo FCA" class="brand-logo">
+            <span class="fw-bold">DCA</span>
+          </a>
+      
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Mostrar navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+      
+          <nav class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+              <li class="nav-item"><a class="nav-link" href="#programa">Programa</a></li>
+              <li class="nav-item"><a class="nav-link" href="#perfiles">Perfiles</a></li>
+              <li class="nav-item"><a class="nav-link" href="#curriculo">Currículo</a></li>
+              <li class="nav-item"><a class="nav-link" href="#seleccion">Selección</a></li>
+              <li class="nav-item"><a class="nav-link" href="#academico">Núcleo académico</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+              <li class="nav-item">
+                <a class="btn btn-light text-primary fw-semibold px-4" target="_blank" rel="noopener" href="http://www.uabc-fca.com/sigap/sistema/">Aplicar ahora</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      
+      <style>
+        .navbar-brand .brand-logo {
+          height: 40px;      /* Ajusta el alto del logo */
+          width: auto;       /* Mantiene la proporción */
+          object-fit: contain;
+          display: block;
+        }
+        .navbar-brand span {
+          font-size: 1.2rem;
+        }
+      </style>
+      
+      
+      <style>
+        .navbar-brand .brand-logo {
+          height: 40px;      /* Ajusta el alto del logo */
+          width: auto;       /* Mantiene la proporción */
+          object-fit: contain;
+          display: block;
+        }
+        .navbar-brand span {
+          font-size: 1.2rem;
+        }
+      </style>
+      
+    <main class="mt-0" id="inicio">
+        <section class="hero position-relative overflow-hidden text-white">
+            <div class="background-shape" aria-hidden="true"></div>
+            <div class="container position-relative">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <span class="badge rounded-pill bg-light text-primary fw-semibold mb-4">Programa consolidado PNPC-CONAHCYT</span>
+                        <h1 class="display-4 fw-bold mb-3">Impulsa la transformación organizacional con investigación de frontera.</h1>
+                        <p class="lead mb-4">El Doctorado en Ciencias Administrativas de la Universidad Autónoma de Baja California forma líderes científicos capaces de generar soluciones estratégicas en una sociedad basada en el conocimiento.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a class="btn btn-primary btn-lg px-4" href="#programa">Conoce el programa</a>
+                            <a class="btn btn-outline-primary btn-lg px-4" href="#seleccion">Revisa la convocatoria</a>
+                        </div>
+                        <div class="hero-meta mt-5 d-flex flex-wrap gap-4">
+                            <div class="meta-item">
+                                <span class="fs-3 fw-bold">3 sedes</span>
+                                <p class="text-white-50 mb-0">Mexicali · Tijuana · Ensenada</p>
+                            </div>
+                            <div class="meta-item">
+                                <span class="fs-3 fw-bold">160 créditos</span>
+                                <p class="text-white-50 mb-0">Plan de estudios semestral</p>
+                            </div>
+                            <div class="meta-item">
+                                <span class="fs-3 fw-bold">8/10</span>
+                                <p class="text-white-50 mb-0">Estudiantes con beca CONAHCYT</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mt-5 mt-lg-0">
+                        <div class="glass-card p-4 p-xl-5">
+                            <h2 class="h4 fw-semibold mb-3">¿Por qué estudiar el DCA?</h2>
+                            <!-- p class="mb-4">Programa orientado a la investigación con reconocimiento nacional como posgrado consolidado. Vive una experiencia doctoral con acompañamiento experto, redes de colaboración y enfoque interdisciplinario.</p> -->
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-user-graduate mt-1 text-primary"></i>
+                                    <span>Formación del investigador por Ejes de Aprendizaje.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-chart-line mt-1 text-primary"></i>
+                                    <span>Profundización en el Análisis de Datos Avanzados.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-lightbulb mt-1 text-primary"></i>
+                                    <span>Impulso del estudio de las Problemáticas Sociales y los Temas de Innovación.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-rocket mt-1 text-primary"></i>
+                                    <span>Promoción del Emprendimiento.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-sliders mt-1 text-primary"></i>
+                                    <span>Flexibilidad Curricular.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-flask mt-1 text-primary"></i>
+                                    <span>Estancias de Investigación.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-bullhorn mt-1 text-primary"></i>
+                                    <span>Divulgación de la Ciencia y la Tecnología.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="fa-solid fa-file-lines mt-1 text-primary"></i>
+                                    <span>Publicaciones de Alto Impacto.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <i class="fa-solid fa-certificate mt-1 text-primary"></i>
+                                    <span>Incremento de Opciones de Titulación.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <i class="fa-solid fa-calendar-days mt-1 text-primary"></i>
+                                    <span>Ingreso al Programa de Manera Anual.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="programa">
+            <div class="container">
+                <div class="row align-items-start g-5">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Acerca del programa</h2>
+                        <p class="lead">Bienvenidas y bienvenidos al Doctorado en Ciencias Administrativas. Nuestro objetivo es formar científicos y científicas capaces de analizar, intervenir y transformar entornos organizacionales desde la investigación rigurosa y la innovación estratégica.</p>
+                        <p>La UABC se mantiene a la vanguardia en posgrado con programas de excelencia que responden a los retos de la educación superior. El DCA es uno de los programas reconocidos como Consolidado dentro del Padrón Nacional de Posgrados de Calidad.</p>
+                        <p>Promovemos redes de colaboración académica, estancias de investigación y vinculación con sectores productivos para construir soluciones que impacten positivamente a la región y al país.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="highlight-grid">
+                            <article class="highlight-card">
+                                <h3>Modalidad</h3>
+                                <p>Programa presencial con dedicación de tiempo completo en tres sedes estratégicas del estado de Baja California.</p>
+                            </article>
+                            <article class="highlight-card">
+                                <h3>Duración</h3>
+                                <p>Seis semestres articulados por seminarios de investigación y actividades prácticas para el desarrollo de la tesis doctoral.</p>
+                            </article>
+                            <article class="highlight-card">
+                                <h3>Vinculación</h3>
+                                <p>Convenios activos con instituciones nacionales e internacionales para fortalecer proyectos colaborativos.</p>
+                            </article>
+                            <article class="highlight-card">
+                                <h3>Innovación</h3>
+                                <p>Enfoque interdisciplinario que integra componentes tecnológicos, sociales y económicos en los proyectos de investigación.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="objetivo-mision-vision">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title mission-vision-title">Objetivo, misión y visión</h2>
+                    <p class="lead">AQUI COLOCARA LA MISION Y VISION.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card">
+                            <h3>Objetivo</h3>
+                            <div class="placeholder-copy" aria-hidden="true">
+                                <p class="">Formar científicos(as) especialistas en ciencias administrativas, que estudian problemas y escenarios con pertinencia científica y social para generar conocimiento, proponer soluciones y políticas públicas. Capaces de transferir conocimiento por medio de la difusión y divulgación, y de aplicar el conocimiento en el diseño de modelos de negocio, innovación de marketing, innovación organizacional e innovación de proceso que mejoren el desempeño de las organizaciones y los territorios.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card">
+                            <h3>Misión</h3>
+                            <div class="placeholder-copy" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card">
+                            <h3>Visión</h3>
+                            <div class="placeholder-copy" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="perfiles">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Perfil de ingreso</h2>
+                        <p>El/la aspirante a ingresar al Doctorado en Ciencias Administrativas debe contar con estudios formales en ciencias administrativas o áreas afines; y/o experiencia profesional o laboral en la administración de empresas u organizaciones. Capaz de comunicarse de forma oral y escrita usando lenguaje formal-científico tanto en español como en inglés, con habilidad para el uso de tecnologías de información y un alto sentido ético. A continuación, se detalla el perfil según conocimientos, habilidades, actitudes y valores que preferentemente debe poseer el aspirante.</p>
+                        <div class="row g-4">
+                            <div class="col-12">
+                                <div class="feature-tile">
+                                    <h3>Conocimientos previos</h3>
+                                    <ul class="mb-0">            
+                                        <li>Administración de las organizaciones, teorías, métodos y técnicas de las ciencias de la administración.</li>
+                                        <li>Metodología para la investigación, métodos de investigación en ciencias administrativas y manejo de las técnicas de recopilación y análisis de datos.</li>
+                                        <li>Estadística inferencial, diseño de hipótesis y pruebas de hipótesis.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="feature-tile">
+                                    <h3>Habilidades y actitudes</h3>
+                                    <ul class="two-column-list">
+                                        <li>Uso de motores y operadores de búsqueda.</li>
+                                        <li>Manejo de tecnologías de información.</li>
+                                        <li>Redacción de textos con lenguaje científico.</li>
+                                        <li>Uso de gestores bibliográficos y lineamientos de APA para citas y referencias.</li>
+                                        <li>Análisis crítico de los problemas.</li>
+                                        <li>Razonamiento lógico, análisis y síntesis.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Perfil de egreso</h2>
+                        <p>Las personas egresadas del programa educativo de Doctorado en Ciencias Administrativas serán competentes para:</p>
+                        <p>Crear ventajas competitivas en las organizaciones que les permitan ser eficientes, anticipar el contexto para potenciar las oportunidades y mitigar las amenazas, innovar en los procesos para elevar la productividad, así como diseñar y aplicar estrategias de posicionamiento y de gestión, por medio de estudios cuantitativos que modelen variables con ética y compromiso con la sustentabilidad.</p>
+                        <p>Evaluar el desempeño de las organizaciones a partir de diagnósticos sistémicos que permitan valorar las estrategias de atracción y retención de talento, la gestión de la diversidad, la administración de personal, los procesos productivos y gestión financiera para proponer soluciones que permitan la perdurabilidad de la organización, con responsabilidad social y enfoque comunitario.</p>
+                        <p>Evaluar las interacciones de los distintos agentes económicos en espacios territoriales, localidades, ciudades, o regiones, a partir del análisis de los modelos de organización y sus posibles impactos en la reestructuración productiva desde diversos enfoques teóricos, metodológicos y prácticos que permitan generar procesos de innovación, aprendizaje tecnológico y desarrollo local con responsabilidad social y sustentabilidad.</p>
+                        <div class="feature-tile">
+                            <h3>Competencias clave</h3>
+                            <ul class="two-column-list">
+                                <li>Aplicar metodologías científicas de investigación.</li>
+                                <li>Proponer estrategias para el desarrollo regional y nacional.</li>
+                                <li>Gestionar tecnologías de información para la toma de decisiones.</li>
+                                <li>Dirigir equipos de investigación multidisciplinarios.</li>
+                                <li>Generar conocimiento nuevo con impacto social.</li>
+                                <li>Promover la responsabilidad y solidaridad profesional.</li>
+                            </ul>
+                            <p class="mt-4 mb-0">El egresado o egresada comprenderá los fenómenos sociales, tecnológicos e industriales que inciden en su proyecto, articulando soluciones desde la investigación aplicada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="curriculo">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Mapa curricular</h2>
+                    <p class="lead">El plan de estudios se organiza en tres etapas y seis semestres con énfasis en la investigación doctoral.</p>
+                </div>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-4">
+                        <div class="stage-card h-100">
+                            <h3>Etapa inicial</h3>
+                            <p>Fundamenta el proyecto de investigación con seminarios y actividades formativas.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="stage-card h-100">
+                            <h3>Etapa intermedia</h3>
+                            <p>Profundiza en el desarrollo metodológico y experimental del proyecto.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="stage-card h-100">
+                            <h3>Etapa final</h3>
+                            <p>Consolida resultados, divulga hallazgos y culmina con la defensa de tesis.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-responsive mt-5">
+                    <table class="table table-bordered align-middle curriculum-table">
+                        <thead>
+                            <tr class="text-center">
+                                <th>Semestre 1</th>
+                                <th>Semestre 2</th>
+                                <th>Semestre 3</th>
+                                <th>Semestre 4</th>
+                                <th>Semestre 5</th>
+                                <th>Semestre 6</th>
+                                <th>Tesis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Seminario de Investigación I</td>
+                                <td>Seminario de Investigación II</td>
+                                <td>Seminario de Investigación III</td>
+                                <td>Seminario de Investigación IV</td>
+                                <td>Seminario de Investigación V</td>
+                                <td>Seminario de Investigación VI</td>
+                                <td class="bg-primary text-white fw-semibold text-center" rowspan="3">Desarrollo de tesis doctoral</td>
+                            </tr>
+                            <tr>
+                                <td>Créditos optativos</td>
+                                <td>Créditos optativos</td>
+                                <td>Créditos optativos</td>
+                                <td>Créditos optativos</td>
+                                <td>Créditos optativos</td>
+                                <td>Créditos optativos</td>
+                            </tr>
+                            <tr>
+                                <td>Actividades de Investigación I</td>
+                                <td>Actividades de Investigación II</td>
+                                <td>Actividades de Investigación III</td>
+                                <td>Actividades de Investigación IV</td>
+                                <td>Actividades de Investigación V</td>
+                                <td>Actividades de Investigación VI</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="row text-center mt-5 g-4">
+                    <div class="col-md-4">
+                        <div class="counter-card">
+                            <span class="display-5 fw-bold">160</span>
+                            <p class="mb-0">Créditos totales del programa</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="counter-card">
+                            <span class="display-5 fw-bold">36</span>
+                            <p class="mb-0">Créditos obligatorios</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="counter-card">
+                            <span class="display-5 fw-bold">24</span>
+                            <p class="mb-0">Créditos optativos sugeridos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="plan">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Plan de estudios</h2>
+                        <p class="lead">Es un plan de estudios organizado de forma semestral, que requiere la acreditación de un total de 160 créditos el cual se compone de 68 obligatorios, 20 optativos y 72 créditos de tesis.</p>
+                        <div class="accordion accordion-flush" id="planAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="obligatoriosHeading">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#obligatorios" aria-expanded="true" aria-controls="obligatorios">
+                                        Cursos obligatorios
+                                    </button>
+                                </h3>
+                                <div id="obligatorios" class="accordion-collapse collapse show" aria-labelledby="obligatoriosHeading" data-bs-parent="#planAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="mb-0">
+                                            <li>Seminario de Investigación Dirigida I</li>
+                                            <li>Seminario de Investigación Dirigida II</li>
+                                            <li>Seminario de Investigación Dirigida III</li>
+                                            <li>Seminario de Investigación Dirigida IV</li>
+                                            <li>Seminario de Investigación Dirigida V</li>
+                                            <li>Seminario de Investigación Dirigida VI</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="optativosHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#optativos" aria-expanded="false" aria-controls="optativos">
+                                        Cursos optativos sugeridos
+                                    </button>
+                                </h3>
+                                <div id="optativos" class="accordion-collapse collapse" aria-labelledby="optativosHeading" data-bs-parent="#planAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="mb-0">
+                                            <li>Administración de proyectos</li>
+                                            <li>Administración estratégica en tecnologías de la información</li>
+                                            <li>Análisis multivariante</li>
+                                            <li>Desarrollo sustentable</li>
+                                            <li>Entorno económico</li>
+                                            <li>Estadística multivariada aplicada</li>
+                                            <li>Finanzas internacionales</li>
+                                            <li>Responsabilidad social y reputación corporativa</li>
+                                            <li>Mercadotecnia estratégica</li>
+                                            <li>Sociedad del conocimiento</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Líneas de generación y aplicación del conocimiento</h2>
+                        <p>El programa de Doctorado en Ciencias Administrativas cuenta con tres líneas de generación y Aplicación del Conocimiento (LGAC):</p>
+                        <div class="feature-tile">
+                            <ul class="mb-0">
+                                <li>Administración y desarrollo de las organizaciones.</li>
+                                <li>Competitividad y desarrollo regional.</li>
+                                <li>Sistemas de innovación.</li>
+                            </ul>
+                        </div>
+                        <div class="glass-card mt-4">
+                            <h3 class="h5 fw-semibold mb-2">Tutorías personalizadas</h3>
+                            <p class="mb-0">Cada estudiante cuenta con acompañamiento de un tutor asignado desde el primer semestre para orientar la ruta académica y el desarrollo de la investigación conforme al Reglamento General de Estudios de Posgrado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="seleccion">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Proceso de selección</h2>
+                        <p class="lead">Prepara tu expediente y participa en la próxima convocatoria. Todos los documentos se capturan a través del Sistema Integral de Gestión Académica de Posgrados (SIGAP).</p>
+                        <ol class="timeline">
+                            <li>
+                                <h3>Registro en línea</h3>
+                                <p>Genera tu solicitud y envía documentación digital en <a href="http://www.uabc-fca.com/sigap/sistema/" target="_blank" rel="noopener">SIGAP</a>.</p>
+                            </li>
+                            <li>
+                                <h3>Expediente académico</h3>
+                                <p>Incluye carta de exposición de motivos, título de licenciatura, grado y cédulas de maestría, certificados con promedio mínimo de 80 y currículum con evidencias.</p>
+                            </li>
+                            <li>
+                                <h3>Anteproyecto de investigación</h3>
+                                <p>Presenta una propuesta alineada a las líneas del programa con dos cartas de recomendación de investigadores.</p>
+                            </li>
+                            <li>
+                                <h3>Evaluaciones</h3>
+                                <p>Aprueba el EXANI-III de CENEVAL, la evaluación CPI y acredita el dominio del inglés con TOEFL ≥ 500 (550 para egreso).</p>
+                            </li>
+                        </ol>
+                        <div class="alert alert-info mt-4" role="note">
+                            <strong>Postulantes internacionales:</strong> deberán acreditar dominio del español, estancia legal vigente, acta de nacimiento legalizada y revalidación de estudios ante la SEP y la UABC con traducciones oficiales.
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Criterios de evaluación</h2>
+                        <table class="table table-striped shadow-sm">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Criterio</th>
+                                    <th scope="col">Descripción</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Examen de conocimientos</td>
+                                    <td>Evaluación diagnóstica sobre fundamentos de ciencias administrativas.</td>
+                                </tr>
+                                <tr>
+                                    <td>Entrevista</td>
+                                    <td>Sesión con el Comité de Estudios de Posgrado para valorar motivación, compromiso y trayectoria.</td>
+                                </tr>
+                                <tr>
+                                    <td>Promedio de maestría</td>
+                                    <td>Se consideran los resultados académicos de posgrado previo.</td>
+                                </tr>
+                                <tr>
+                                    <td>Certificación de inglés</td>
+                                    <td>TOEFL vigente con 500 puntos o más.</td>
+                                </tr>
+                                <tr>
+                                    <td>Protocolo de investigación</td>
+                                    <td>Claridad y viabilidad del anteproyecto presentado.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="cta-card mt-4">
+                            <h3 class="h5 fw-semibold">Convocatoria vigente</h3>
+                            <p class="mb-3">Consulta fechas clave, requisitos completos y asesoría personalizada para tu postulación.</p>
+                            <a class="btn btn-primary" href="mailto:mnava35@uabc.edu.mx">Solicitar información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="academico">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Núcleo académico</h2>
+                    <p class="lead">Investigadoras e investigadores comprometidos con el desarrollo científico y la formación de talento de alto nivel.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Moisés Hussein Chávez Hernández</h3>
+                            <p class="mb-1">CVU: 225345</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Sheila Delhumeau Rivera</h3>
+                            <p class="mb-1">CVU: 76936</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Isis Arlene Díaz Carrión</h3>
+                            <p class="mb-1">CVU: 387043</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Oscar Galván Mendoza</h3>
+                            <p class="mb-1">CVU: 503411</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Blanca Rosa García Rivera</h3>
+                            <p class="mb-1">CVU: 201360</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Virginia Guadalupe López Torres</h3>
+                            <p class="mb-1">CVU: 241214</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Diego Alfredo Pérez Rivas</h3>
+                            <p class="mb-1">CVU: 220830</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Diana Villegas Loeza</h3>
+                            <p class="mb-1">CVU: 334814</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Lizzette Velasco Aulcy</h3>
+                            <p class="mb-1">CVU: ??????</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                     <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Mónica Fernanda Araníbar</h3>
+                            <p class="mb-1">CVU: ??????</p>
+                            <p class="text-muted mb-0">Ensenada</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Sósima Carrillo</h3>
+                            <p class="mb-1">CVU: 393201</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Zulema Córdova Ruiz</h3>
+                            <p class="mb-1">CVU: 769379</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Adelaida Figueroa Villanueva</h3>
+                            <p class="mb-1">CVU: 215682</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Judith Ley García</h3>
+                            <p class="mb-1">CVU: 86398</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Erika García Meneses</h3>
+                            <p class="mb-1">CVU: 209652</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Manuel Alejandro Ibarra Cisneros</h3>
+                            <p class="mb-1">CVU: 246562</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Luis Ramón Moreno Moreno</h3>
+                            <p class="mb-1">CVU: 38662</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Mayra Yesenia Nava Rubio</h3>
+                            <p class="mb-1">CVU: 411419</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Eduardo Sánchez López</h3>
+                            <p class="mb-1">CVU: 217231</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Roberto Carlos Valdés Hernández</h3>
+                            <p class="mb-1">CVU: 380641</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Juan Benito Vela Reyna</h3>
+                            <p class="mb-1">CVU: 426816</p>
+                            <p class="text-muted mb-0">Mexicali</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Duniesky Feito Madrigal</h3>
+                            <p class="mb-1">CVU: 478998</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Ismael Plascencia López</h3>
+                            <p class="mb-1">CVU: 97763</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Margarita Ramírez Ramírez</h3>
+                            <p class="mb-1">CVU: 301360</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dr. Eduardo Ahumada Tello</h3>
+                            <p class="mb-1">CVU: 248775</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Ma. del Carmen Alcalá Álvarez</h3>
+                            <p class="mb-1">CVU: 201585</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Esperanza Manrique Rojas</h3>
+                            <p class="mb-1">CVU: 250745</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="person-card">
+                            <h3>Dra. Verónica Guadalupe De la O Burrola</h3>
+                            <p class="mb-1">CVU: 35353</p>
+                            <p class="text-muted mb-0">Tijuana</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light" id="cohorte">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <h2 class="section-title">Cohorte generacional</h2>
+                        <p class="lead">El programa mantiene una comunidad diversa y colaborativa con presencia equilibrada en las tres sedes.</p>
+                        <p class="mb-0">Los datos reflejan el crecimiento sostenido del doctorado y el compromiso por consolidar proyectos con impacto regional.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="table-responsive shadow-sm">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-dark text-center">
+                                    <tr>
+                                        <th>Generación</th>
+                                        <th>Ensenada</th>
+                                        <th>Mexicali</th>
+                                        <th>Tijuana</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <td>I</td>
+                                        <td>3</td>
+                                        <td>9</td>
+                                        <td>7</td>
+                                        <td>19</td>
+                                    </tr>
+                                    <tr>
+                                        <td>II</td>
+                                        <td>5</td>
+                                        <td>10</td>
+                                        <td>3</td>
+                                        <td>18</td>
+                                    </tr>
+                                    <tr>
+                                        <td>III</td>
+                                        <td>9</td>
+                                        <td>11</td>
+                                        <td>11</td>
+                                        <td>31</td>
+                                    </tr>
+                                    <tr>
+                                        <td>IV</td>
+                                        <td>10</td>
+                                        <td>9</td>
+                                        <td>10</td>
+                                        <td>29</td>
+                                    </tr>
+                                    <tr>
+                                        <td>V</td>
+                                        <td>10</td>
+                                        <td>8</td>
+                                        <td>10</td>
+                                        <td>28</td>
+                                    </tr>
+                                    <tr class="table-secondary fw-semibold">
+                                        <td>Total por sede</td>
+                                        <td>37</td>
+                                        <td>47</td>
+                                        <td>41</td>
+                                        <td>125</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="becas">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Becas y apoyos</h2>
+                        <p class="lead">Impulsamos el desarrollo profesional de nuestra comunidad estudiantil con el respaldo del Consejo Nacional de Humanidades, Ciencias y Tecnologías.</p>
+                        <p>El 80% de nuestras y nuestros estudiantes cuentan con una beca nacional de posgrado. Conoce los lineamientos vigentes y los compromisos académicos asociados.</p>
+                        <!--<a class="btn btn-outline-primary" target="_blank" rel="noopener" href="https://www.conacyt.gob.mx/index.php/becas-y-posgrados/becas-nacionales">Más información sobre becas CONAHCYT</a>-->
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="glass-card text-center py-5">
+                            <i class="fa-solid fa-award text-primary fa-3x mb-4" aria-hidden="true"></i>
+                            <h3 class="h4 fw-semibold">Compromiso con la excelencia</h3>
+                            <p class="mb-0">Acompañamos el cumplimiento de metas académicas semestrales y la participación en actividades de investigación, docencia y divulgación.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pt-5 bg-dark text-white" id="contacto">
+        <div class="container pb-4">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3 class="h5">Coordinación general</h3>
+                    <p class="mb-1">Dra. Mayra Yesenia Nava Rubio</p>
+                    <p class="mb-1">Facultad de Ciencias Administrativas, Mexicali</p>
+                    <a class="link-light" href="mailto:mnava35@uabc.edu.mx">mnava35@uabc.edu.mx</a>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h5">Coordinación Tijuana</h3>
+                    <p class="mb-1">Dr. Duniesky Feito Madrigal</p>
+                    <p class="mb-1">Facultad de Contaduría y Administración, Tijuana</p>
+                    <a class="link-light" href="mailto:duniesky.feito.madrigal@uabc.edu.mx">duniesky.feito.madrigal@uabc.edu.mx</a>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h5">Coordinación Ensenada</h3>
+                    <p class="mb-1">Dra. Virginia Guadalupe López Torres</p>
+                    <p class="mb-1">Facultad de Ciencias Administrativas y Sociales, Ensenada</p>
+                    <a class="link-light" href="mailto:virginia.lopez@uabc.edu.mx">virginia.lopez@uabc.edu.mx</a>
+                </div>
+            </div>
+        </div>
+        <div class="border-top border-secondary py-4">
+            <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-3">
+                <p class="mb-0">&copy; 2025 Facultad de Ciencias Administrativas, UABC. Todos los derechos reservados.</p>
+                <div class="d-flex align-items-center gap-3">
+                    <span class="text-white-50">Síguenos:</span>
+                    <a class="text-white" href="https://www.facebook.com/UABCMGTIC/" target="_blank" rel="noopener" aria-label="Facebook FCA UABC"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                    <a class="text-white" href="https://www.uabc.mx/" target="_blank" rel="noopener" aria-label="Sitio oficial UABC"><i class="fa-solid fa-globe fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script>
+        (function () {
+            const navLinks = document.querySelectorAll('#mainNav .nav-link');
+            const navbar = document.getElementById('mainNav');
+            const toggler = document.querySelector('.navbar-toggler');
+
+            if (!navbar || !toggler) {
+                return;
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.getComputedStyle(toggler).display !== 'none' && navbar.classList.contains('show')) {
+                        toggler.click();
+                    }
+                });
+            });
+        })();
+
+        window.addEventListener('load', () => {
+            const cards = document.querySelectorAll('.mission-vision-card');
+            if (!cards.length || typeof gsap === 'undefined') {
+                return;
+            }
+
+            gsap.from('.mission-vision-title', {
+                y: 20,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power2.out'
+            });
+
+            gsap.from(cards, {
+                y: 30,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power2.out',
+                stagger: 0.15,
+                delay: 0.1
+            });
+        });
+    </script>
+</body>
+</html>
